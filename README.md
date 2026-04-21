@@ -227,7 +227,7 @@ Notebook používa LoRA prístup na efektívny fine-tuning veľkého jazykového
 - prispôsobenie modelu doménovým dátam,
 - následnú evaluáciu na NER úlohe.
 
-## Ako na sebe skripty nadväzujú
+## Ako na seba skripty nadväzujú
 
 Najpraktickejší tok práce je tento:
 
