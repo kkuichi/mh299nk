@@ -1,0 +1,6 @@
+name: DP
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - notebook
