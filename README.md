@@ -1,4 +1,4 @@
-# mh299nk - Metódy extrahovania informácií z medicínskych dát
+# Metódy extrahovania informácií z medicínskych dát
 
 Príručka k diplomovej práci pre rozpoznávanie pomenovaných entít v medicínskych textoch. Repozitár obsahuje viacero prístupov k rovnakému problému: transformerové modely, transformer s CRF vrstvou, BiLSTM a experimenty s veľkými jazykovými modelmi.
 
